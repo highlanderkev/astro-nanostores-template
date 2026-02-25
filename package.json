@@ -13,7 +13,7 @@
   "dependencies": {
     "@astrojs/preact": "^2.0.2",
     "@nanostores/preact": "^0.1.3",
-    "astro": "^2.0.8",
+    "astro": "^5.15.9",
     "nanostores": "^0.5.12",
     "preact": "^10.7.3"
   }
